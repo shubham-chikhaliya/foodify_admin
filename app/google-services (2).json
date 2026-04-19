@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "197669283750",
+    "project_id": "foodifydb",
+    "storage_bucket": "foodifydb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:197669283750:android:790c4623b59082c79c1167",
+        "android_client_info": {
+          "package_name": "com.llabs.foodify_admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWf5sLwuAThmK0RX9IoOyYv0hJnJfq5VY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

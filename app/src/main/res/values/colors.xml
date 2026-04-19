@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="background_grey">#F5F5F5</color>
+    <color name="background_light">#F8F9FA</color>
+
+    <!-- Theme Colors -->
+    <color name="admin_red">#FF3B30</color>
+    <color name="admin_blue">#1976D2</color>
+    <color name="pill_red_light">#FF8A80</color>
+    <color name="text_grey">#9E9E9E</color>
+    <color name="text_dark">#1D2939</color>
+    <color name="divider_color">#EAECF0</color>
+
+    <!-- Dashboard Grid Colors -->
+    <color name="card_orange">#FFCB81</color>
+    <color name="icon_orange">#FFB74D</color>
+    <color name="card_blue">#9AC9FF</color>
+    <color name="icon_blue">#42A5F5</color>
+    <color name="card_purple">#8C8AE6</color>
+    <color name="icon_purple">#7986CB</color>
+    <color name="card_green">#8DED9D</color>
+    <color name="icon_green">#66BB6A</color>
+
+    <!-- Status & Action Colors -->
+    <color name="status_pending_bg">#FFF3C4</color>
+    <color name="status_pending_text">#A87900</color>
+    <color name="status_preparing_bg">#C8E6C9</color>
+    <color name="status_preparing_text">#2E7D32</color>
+    <color name="btn_accept">#E65100</color>
+    <color name="btn_assign">#1976D2</color>
+    <color name="food_tag_orange">#EF6C00</color>
+    <color name="btn_dark">#0C111D</color>
+
+    <!-- Menu Screen -->
+    <color name="category_inactive">#E0E0E0</color>
+    <color name="category_stroke">#D0D5DD</color>
+    <color name="dot_available">#2ECC71</color>
+    <color name="indicator_grey">#D1D5DB</color>
+    <color name="indicator_thumb">#6B7280</color>
+    <color name="placeholder_bg">#F2F4F7</color>
+    <color name="input_bg">#F9FAFB</color>
+    <color name="input_stroke">#D0D5DD</color>
+    <color name="pill_active">#1D2939</color>
+    <color name="pill_inactive">#E0E0E0</color>
+
+    <!-- Other -->
+    <color name="rating_orange">#FFB300</color>
+    <color name="status_green">#2ECC71</color>
+    <color name="status_red">#E74C3C</color>
+    <color name="card_stroke">#BDBDBD</color>
+    <color name="icon_purple_light">#7F56D9</color>
+</resources>
